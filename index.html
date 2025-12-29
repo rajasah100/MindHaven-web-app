@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MindHaven</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="/MindHavan/media.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="nav-bar">
+      <div class="logo">
+        <a href="#home">Mind<span>Haven</span></a>
+      </div>
+      <div class="menu-item">
+        <ul class="item">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#therapists">Our Therapists</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="button">
+        <a href="#chat">Chat Now</a>
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+          class="lucide lucide-message-circle">
+          <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+        </svg>
+
+      </div>
+    </div>
+
+    <section class="hero-section">
+      <div class="head">
+        <h1>
+          Your Journey to <span>Mental<br />Wellness</span> Begins Here
+        </h1>
+      </div>
+      <div class="pra">
+        <p>
+          At MindHavan, we provide a safe space for healing, growth, and
+          transformation. Our <br />
+          experienced therapists are dedicated to helping you navigate life's
+          challenges and <br />
+          discover your path to wellbeing.
+        </p>
+      </div>
+      <div class="hero-btn">
+        <a class="book" href="#book-session">Book a Session</a>
+        <a class="serve" href="#explore-services">Explore Services</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- Our Services -->
+  <section class="services" id="services">
+    <div class="text-heading">
+      <h1>Our Services</h1>
+    </div>
+    <div class="text-pra">
+      <p>
+        We offer a wide range of mental health services tailored to meet your
+        unique needs and help <br />
+        you achieve lasting wellbeing.
+      </p>
+    </div>
+    <div class="cards-container">
+      <div class="card">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-heart h-12 w-12 text-teal-500">
+            <path
+              d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z">
+            </path>
+          </svg>
+        </div>
+        <div class="card-text">
+          <h2>Individual Therapy</h2>
+          <p>
+            One-on-one sessions focused on your personal growth and mental
+            wellbeing.
+          </p>
+        </div>
+        <div class="card-btn">
+          <h4>Learn More →</h4>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-users h-12 w-12 text-teal-500">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+        </div>
+        <div class="card-text">
+          <h2>Couples Counseling</h2>
+          <p>
+            Strengthen your relationship and improve communication with your
+            partner.
+          </p>
+        </div>
+        <div class="card-btn">
+          <h4>Learn More →</h4>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-brain h-12 w-12 text-teal-500">
+            <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"></path>
+            <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"></path>
+            <path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"></path>
+            <path d="M17.599 6.5a3 3 0 0 0 .399-1.375"></path>
+            <path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"></path>
+            <path d="M3.477 10.896a4 4 0 0 1 .585-.396"></path>
+            <path d="M19.938 10.5a4 4 0 0 1 .585.396"></path>
+            <path d="M6 18a4 4 0 0 1-1.967-.516"></path>
+            <path d="M19.967 17.484A4 4 0 0 1 18 18"></path>
+          </svg>
+        </div>
+        <div class="card-text">
+          <h2>Anxiety & Depression</h2>
+          <p>Specialized treatment for anxiety disorders and depression.</p>
+        </div>
+        <div class="card-btn">
+          <h4>Learn More →</h4>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-coffee h-12 w-12 text-teal-500">
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
+            <line x1="6" x2="6" y1="2" y2="4"></line>
+            <line x1="10" x2="10" y1="2" y2="4"></line>
+            <line x1="14" x2="14" y1="2" y2="4"></line>
+          </svg>
+        </div>
+        <div class="card-text">
+          <h2>Stress Management</h2>
+          <p>
+            Learn effective techniques to manage stress and prevent burnout.
+          </p>
+        </div>
+        <div class="card-btn">
+          <h4>Learn More →</h4>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-calendar h-12 w-12 text-teal-500">
+            <path d="M8 2v4"></path>
+            <path d="M16 2v4"></path>
+            <rect width="18" height="18" x="3" y="4" rx="2"></rect>
+            <path d="M3 10h18"></path>
+          </svg>
+        </div>
+        <div class="card-text">
+          <h2>Grief Counseling</h2>
+          <p>Support through the grieving process and coping with loss.</p>
+        </div>
+        <div class="card-btn">
+          <h4>Learn More →</h4>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-compass h-12 w-12 text-teal-500">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </div>
+        <div class="card-text">
+          <h2>Life Transitions</h2>
+          <p>
+            Guidance through major life changes and finding new direction.
+          </p>
+        </div>
+        <div class="card-btn">
+          <h4>Learn More →</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Book Consultation -->
+  <section class="book-section">
+    <a href="#book">Book a Consultation</a>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <div class="detail">
+      <div class="image">
+        <img src="/about.jpeg" alt="" />
+      </div>
+      <div class="about-detail">
+        <div class="about-heading">
+          <h1>About MindHavan</h1>
+        </div>
+        <div class="about-pra">
+          <p>
+            Founded in 2025, MindHavan was created with a simple mission: to
+            make quality mental healthcare accessible to everyone. We believe
+            that mental wellbeing is just as important as physical health, and
+            that everyone deserves a safe space to heal and grow.
+          </p>
+          <br />
+          <p>
+            Our team of experienced therapists and counselors are dedicated to
+            providing personalized care that addresses your unique needs. We
+            utilize evidence-based approaches while also recognizing that each
+            person's journey is different.
+          </p>
+          <br />
+          <p>
+            At MindHavan, we're committed to creating a judgment-free
+            environment where you can explore your thoughts, feelings, and
+            experiences with professional guidance and support.
+          </p>
+        </div>
+        <div class="about-btn">
+          <a href="#therapists">Meet Our Team</a>
+          <a class="touch-btn" href="touch">Get in Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Therapists -->
+  <section class="therapists" id="therapists">
+    <div class="therapists-text">
+      <div class="therp-head">
+        <h1>Our Therapists</h1>
+      </div>
+      <div class="therp-pra">
+        <p>
+          Meet our team of experienced mental health professionals dedicated
+          to supporting your <br />
+          wellbeing and growth.
+        </p>
+      </div>
+    </div>
+    <div class="therp-card-container">
+      <div class="therp-card">
+        <div class="img">
+          <img src="/doctor/1-doctor.jpg" alt="" />
+        </div>
+
+        <div class="card-head1">
+          <h2>Dr. Pawan Sharma</h2>
+        </div>
+        <div class="card-head2">
+          <p>Psychiatrist</p>
+        </div>
+        <div class="therp-hobby">
+          <span>Couples Therapy</span>
+          <span>Family Dynamics</span>
+          <span>Relationship Issues</span>
+        </div>
+        <div class="card-prag">
+          <p>
+            Pawan Sharma specializes in helping couples and families improve
+            communication and resolve conflicts. He creates a supportive
+            environment for all voices to be heard.
+          </p>
+        </div>
+        <div class="card-btns">
+          <h4>Book a Session →</h4>
+        </div>
+      </div>
+
+      <div class="therp-card">
+        <div class="img">
+          <img src="/MindHavan/doctor/2-doctor.jpeg" alt="" />
+        </div>
+        <div class="card-head1">
+          <h2>Dr. Bastabika Neupane</h2>
+        </div>
+        <div class="card-head2">
+          <p>Psychiatrist</p>
+        </div>
+        <div class="therp-hobby">
+          <span>Medication Management</span>
+          <span>Mood Disorders</span>
+          <span>ADHD</span>
+        </div>
+        <div class="card-prag">
+          <p>
+            Dr. Patel takes a holistic approach to psychiatric care,
+            considering lifestyle factors alongside medication when treating
+            mental health conditions.
+          </p>
+        </div>
+        <div class="card-btns">
+          <h4>Book a Session →</h4>
+        </div>
+      </div>
+
+      <div class="therp-card">
+        <div class="img">
+          <img src="/MindHavan/doctor/3.jpeg" alt="" />
+        </div>
+        <div class="card-head1">
+          <h2>James Wilson, LCSW</h2>
+        </div>
+        <div class="card-head2">
+          <p>Licensed Clinical Social Worker</p>
+        </div>
+        <div class="therp-hobby">
+          <span>Grief & Loss</span>
+          <span>Life Transitions</span>
+          <span>Men's Issues</span>
+        </div>
+        <div class="card-prag">
+          <p>
+            James provides compassionate support for those navigating grief,
+            loss, and major life changes. He believes in meeting clients where
+            they are in their journey.
+          </p>
+        </div>
+        <div class="card-btns">
+          <h4>Book a Session →</h4>
+        </div>
+      </div>
+
+      <div class="therp-card">
+        <div class="img">
+          <img src="/MindHavan/doctor/4.jpeg" alt="" />
+        </div>
+        <div class="card-head1">
+          <h2>Dr.Sarah Johnson</h2>
+        </div>
+        <div class="card-head2">
+          <p>Clinical Psychogogist</p>
+        </div>
+        <div class="therp-hobby">
+          <span>Anxiety</span>
+          <span>Depression</span>
+          <span>Trauma</span>
+        </div>
+        <div class="card-prag">
+          <p>
+            Dr. Johnson has over 15 years of experience helping clients
+            overcome anxiety and depression. Her approach combines
+            cognitive-behavioral therapy with mindfulness techniques.
+          </p>
+        </div>
+        <div class="card-btns">
+          <h4>Book a Session →</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Testimonials -->
+
+  <!-- Mental Health Resources -->
+  <div class="health-container" id="blog">
+    <div class="health-heading">
+      <h3>Mental Health Resources</h3>
+    </div>
+    <div class="health-prag">
+      <p>
+        Explore our collection of articles and resources designed to support
+        your mental wellbeing <br />
+        journey and provide valuable insights.
+      </p>
+    </div>
+    <div class="healthResources-container">
+      <div class="health-card">
+        <div class="health-img">
+          <img src="/MindHavan/doctor/sleep.jpg" alt="" />
+        </div>
+        <div class="health-datename">
+          <span>May 15,2025</span>
+          <span>• Sarah Johnson</span>
+        </div>
+        <div class="card-title">
+          <h4>The Connection Between Sleep Quality and Mental Health</h4>
+        </div>
+        <div class="card-pragra">
+          <p>
+            Sleep and mental health are deeply interconnected, with each influencing the other in a bidirectional
+            relationship. Disruptions in sleep can significantly affect your overall well being, often contributing to
+            or worsening conditions such as depression and anxiety. When you don’t get enough quality rest, your mood
+            and energy levels can suffer, making it much harder to cope with daily stressors.
+          </p>
+        </div>
+        <div class="card-button">
+          <h4>Read More →</h4>
+        </div>
+      </div>
+
+      <div class="health-card">
+        <div class="health-img">
+          <img src="/MindHavan/doctor/depression.jpg" alt="" />
+        </div>
+        <div class="health-datename">
+          <span>May 15,2025</span>
+          <span>• James Wilson, LCSW</span>
+        </div>
+        <div class="card-title">
+          <h4>Can Exercise Help With Anxiety and Depression?</h4>
+        </div>
+        <div class="card-pragra">
+          <p>
+            When struggling with anxiety or depression, finding relief can feel overwhelming. While therapy and
+            medication are frequently essential parts of treatment, research shows that regular exercise can be a
+            powerful tool for improving mental health. Moving your body doesn’t just benefit your physical well being,
+            it has a direct impact on your mood, stress levels, and overall brain function. At Mindhaven, we provide
+            expert medication management and mental health support through telehealth services across Rhode Island,
+            Massachusetts, New Mexico, Texas, and Maryland. We are here to help you find the right treatment plan,
+            whether that includes medication, lifestyle changes, or both.
+          </p>
+        </div>
+        <div class="card-button">
+          <h4>Read More →</h4>
+        </div>
+      </div>
+
+      <div class="health-card">
+        <div class="health-img">
+          <img src="/MindHavan/doctor/medication.jpg" alt="" />
+        </div>
+        <div class="health-datename">
+          <span>April 10, 2025</span>
+          <span>• Michael Chen, LMFT</span>
+        </div>
+        <div class="card-title">
+          <h4>How Long Does It Take for Medication to Work?</h4>
+        </div>
+        <div class="card-pragra">
+          <p>
+            Starting a new mental health medication can be a big step, and one of the most common questions people have
+            is: How long will it take to start feeling better? The answer depends on several factors, including the type
+            of medication, your body’s response, and the condition being treated. While some medications provide relief
+            within hours or days, others take weeks to reach full effectiveness. At Mindhaven, we provide telehealth
+            medication management services across Rhode Island, Massachusetts, New Mexico, Texas, and Maryland, making
+            it easier to get the care you need from the comfort of home.
+          </p>
+        </div>
+        <div class="card-button">
+          <h4>Read More →</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- View All Articles -->
+  <div class="articles">
+    <a href="articles">View All Articles</a>
+  </div>
+
+  <!-- Book an Appointment -->
+  <section class="bookapp-container" id="book">
+    <div class="book-title">
+      <h2>Book an Appointment</h2>
+    </div>
+    <div class="book-pragra">
+      <p>
+        Take the first step on your wellness journey. Schedule an appointment
+        with one of our <br />
+        experienced therapists using the form below.
+      </p>
+    </div>
+
+    <form>
+      <div class="form-container">
+        <div class="full-name">
+          <label for="name">Full Name</label> <br />
+          <input type="text" id="name" name="name" required placeholder="Enter your Name" />
+        </div>
+        <div class="emailadd">
+          <label for="email">Email.Address</label><br />
+          <input type="email" name="email" id="email" />
+        </div>
+        <div class="phoneno">
+          <label for="phoneNo">Phone Number</label> <br />
+          <input type="tel" name="phoneNo" id="phoneNo" />
+        </div>
+        <div class="select-therapist">
+          <label for="select-thera">Select Therapist</label> <br />
+          <select name="select-thera" id="select-thera">
+            <option value="">Select a Therapist</option>
+            <option value="">Dr.Sarah Johnson - Clinical Psychologist</option>
+            <option value="">
+              Michael Chen - Marriage & Family Therapist
+            </option>
+            <option value="">Dr. Amara Patel - Psychiatric</option>
+            <option value="">
+              James Wilson - Licensed Clinical Social Worker
+            </option>
+          </select>
+        </div>
+        <div class="serviceType">
+          <label for="service-type">Service Type</label><br />
+          <select name="service-type" id="service-type">
+            <option value="">Select a Service</option>
+            <option value="">Initial Consultation</option>
+            <option value="">Individual</option>
+            <option value="">Couples Connseling</option>
+            <option value="">Family Therapy</option>
+            <option value="">Medication Review</option>
+            <option value="">Crisis Intervention</option>
+          </select>
+        </div>
+        <div class="preferredDate">
+          <label for="date">Preferrd Date</label><br />
+          <input type="date" required />
+        </div>
+        <div class="preferredTime">
+          <label for="time">Preferrd Time</label> <br />
+          <select name="time" id="time">
+            <option value="">Select Time</option>
+            <option value="">10:00 AM</option>
+            <option value="">11:00 AM</option>
+            <option value="">12:00 AM</option>
+            <option value="">2:00 PM</option>
+            <option value="">3:00 PM</option>
+            <option value="">4:00 PM</option>
+          </select>
+        </div>
+      </div>
+      <div class="additional-note">
+        <label for="addnote">Additional None (Optional)</label><br />
+        <textarea name="addnote" id="addnote"
+          placeholder="Please share any specific concerns or information that might be helpful for your therapist."
+          rows="5" cols="50"></textarea>
+      </div>
+
+      <div class="form-buttton">
+        <div class="submit-logotext">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-calendar h-5 w-5 mr-2">
+            <path d="M8 2v4"></path>
+            <path d="M16 2v4"></path>
+            <rect width="18" height="18" x="3" y="4" rx="2"></rect>
+            <path d="M3 10h18"></path>
+          </svg>
+
+          <a href="appo-submit">Request Appointment</a>
+        </div>
+      </div>
+    </form>
+  </section>
+  <div class="call-contact">
+    <p>
+      Need immediate assistance? Call us at +977 9804702922 or use our chat
+      service.
+    </p>
+  </div>
+
+  <!-- Get in Touch -->
+
+  <section class="getTouch" id="contact">
+    <div class="touch-tittle">
+      <h2>Get in Touch</h2>
+    </div>
+    <div class="touch-prag">
+      <p>
+        Have questions or ready to schedule your first appointment? Reach out
+        to us using any of <br />
+        methods below.
+      </p>
+    </div>
+
+    <div class="getTouch-container">
+      <div class="contact-information">
+        <div class="information-tittle">
+          <h3>Contact Information</h3>
+        </div>
+        <div class="info-address">
+          <div class="address-logoHead">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-map-pin h-6 w-6 text-teal-500">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <h3>Address</h3>
+          </div>
+          <div class="address-prag">
+            <p>123 Wellness Way</p>
+            <p>Cape Town, 8001</p>
+            <p>South Africa</p>
+          </div>
+        </div>
+        <div class="info-phone">
+          <div class="phone-logoHead">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-phone h-6 w-6 text-teal-500">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
+            </svg>
+            <h3>Phone</h3>
+          </div>
+
+          <div class="phone-prag">
+            <p>+977 9804702922</p>
+          </div>
+        </div>
+        <div class="touch-email">
+          <div class="email-logoHead">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-mail h-6 w-6 text-teal-500">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <h3>Email</h3>
+          </div>
+
+          <div class="email-prag">
+            <p>info@mindhaven.co.za</p>
+          </div>
+        </div>
+        <div class="touch-hours">
+          <div class="hours-logoHead">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-clock h-6 w-6 text-teal-500">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <h3>Hours</h3>
+          </div>
+          <div class="hours-prag">
+            <p>Sunday - Thursday: 8:00 AM - 6:00 PM</p>
+            <p>Friday: 8:00 AM - 2:00 PM</p>
+            <p>Saturday: Closed</p>
+          </div>
+        </div>
+        <div class="info-follow">
+          <div class="follow-head">
+            <h4>Follow Us</h4>
+          </div>
+          <div class="follow-logo">
+            <div class="facebook-logo" style="width: 30px">
+              <a href="https://google.com/" target="_blank">
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.879V14.89h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.989C18.343 21.129 22 16.991 22 12">
+                  </path>
+                </svg>
+              </a>
+            </div>
+            <div class="instagram-logo" style="width: 30px">
+              <a href="https://instagram.com" target="_blank">
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z">
+                  </path>
+                </svg>
+              </a>
+            </div>
+            <div class="twitter-logo" style="width: 30px">
+              <a href="https://x.com/" target="_blank">
+                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84">
+                  </path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="send-message">
+        <div class="message-head">
+          <h2>Send Us a Message</h2>
+        </div>
+        <form action="submit-message">
+          <div class="send-name">
+            <label for="fname">Name</label> <br />
+            <input type="text" name="fname" id="fname" />
+          </div>
+          <div class="send-email">
+            <label for="femail">Email</label> <br />
+            <input type="email" name="femail" id="femail" />
+          </div>
+          <div class="send-phone">
+            <label for="fphone">Phone (optional)</label> <br />
+            <input type="tel" name="fphone" id="fphone" />
+          </div>
+          <div class="send-mess">
+            <label for="fmessage">Message</label> <br />
+            <textarea name="fmessage" id="fmessage" rows="5" cols="33"></textarea>
+          </div>
+          <div class="sent-botton">
+            <a href="#message-submitted">Send Message</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-container">
+    <div class="detail-copywrite">
+      <h2>MindHaven</h2>
+      <p>
+        Your trusted partner on the journey to mental <br />
+        wellness and personal growth.
+      </p>
+      <p class="copy-write">
+        © 2025 MindHavan. <br />
+        All rights reserved.
+      </p>
+    </div>
+
+    <div class="quick-links">
+      <div class="quick-head">
+        <h3>Quick Links</h3>
+      </div>
+      <div class="quick-items">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#therapists">Our Therapists</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-services">
+      <div class="services-heading">
+        <h3>Services</h3>
+      </div>
+      <div class="footer-items">
+        <ul>
+          <li><a href="#services">Individual Therapy</a></li>
+          <li><a href="#services">Couples Counseling</a></li>
+          <li><a href="#services">Anxiety & Depression</a></li>
+          <li><a href="#services">Stress Management</a></li>
+          <li><a href="#services">Grief Counseling</a></li>
+          <li><a href="#services">Life Transitions</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-legals">
+      <div class="legal-head">
+        <h3>Legal</h3>
+      </div>
+      <div class="legal-items">
+        <ul>
+          <li><a href="#privacy-policy">Privacy Policy</a></li>
+          <li><a href="#terms-service">Terms of Service</a></li>
+          <li><a href="#cookie-policy">Cookie Policy</a></li>
+          <li><a href="#POPIA-compliance">POPIA Compliance</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
